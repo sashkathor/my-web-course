@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameShelf — Твоя особиста бібліотека відеоігор</title>
+  </head>
+  <body>
+    <header>
+      <a href="#">GameShelf</a>
+      <nav aria-label="Головна навігація">
+        <ul>
+          <li><a href="#features">Можливості</a></li>
+          <li><a href="#pricing">Тарифи</a></li>
+          <li><a href="#subscribe">Ранній доступ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <h1>Усі твої ігри в одній зручній колекції</h1>
+        <p>
+          GameShelf допомагає впорядкувати пройдені ігри, вести список бажаного,
+          ставити власні оцінки та ділитися добірками з друзями без зайвого
+          шуму.
+        </p>
+        <a href="#subscribe">Спробувати безкоштовно</a>
+      </section>
+
+      <section id="features">
+        <h2>Основні можливості</h2>
+
+        <article>
+          <h3>Єдиний каталог для всіх платформ</h3>
+          <p>
+            Об’єднуй ігри з ПК, консолей та портативних пристроїв в одному
+            профілі зі швидким пошуком та фільтрами за жанрами.
+          </p>
+        </article>
+
+        <article>
+          <h3>Трекінг прогресу проходження</h3>
+          <p>
+            Позначай статуси «Граю зараз», «Пройдено», «У планах» або
+            «Відкладено», щоб ніколи не губити розпочаті сюжети.
+          </p>
+        </article>
+
+        <article>
+          <h3>Особисті нотатки та рейтинги</h3>
+          <p>
+            Зберігай враження після фінальних титрів, виставляй оцінки за
+            власною шкалою та формуй топ улюблених релізів року.
+          </p>
+        </article>
+
+        <article>
+          <h3>Тематичні списки та колекції</h3>
+          <p>
+            Створюй власні добірки на кшталт «Найкращі інді» або «Ігри на
+            вихідні» та надсилай їх друзям одним посиланням.
+          </p>
+        </article>
+      </section>
+
+      <section id="pricing">
+        <h2>Тарифні плани</h2>
+        <table>
+          <caption>
+            Порівняння можливостей тарифів GameShelf
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Функція</th>
+              <th scope="col">Free</th>
+              <th scope="col">Pro</th>
+              <th scope="col">Team / Club</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Кількість ігор у колекції</th>
+              <td>До 50 ігор</td>
+              <td>Безлімітно</td>
+              <td>Безлімітно</td>
+            </tr>
+            <tr>
+              <th scope="row">Власні списки та теги</th>
+              <td>До 3 списків</td>
+              <td>Безлімітно</td>
+              <td>Спільні списки для групи</td>
+            </tr>
+            <tr>
+              <th scope="row">Статистика проходжень за рік</th>
+              <td>Базова</td>
+              <td>Розширена аналітика</td>
+              <td>Розширена + експорт у CSV</td>
+            </tr>
+            <tr>
+              <th scope="row">Вартість на місяць</th>
+              <td>0 грн</td>
+              <td>99 грн</td>
+              <td>249 грн</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="subscribe">
+        <h2>Отримай ранній доступ</h2>
+        <p>
+          Залиш свої контакти, щоб першим протестувати платформу та отримати
+          бонусний статус на старті.
+        </p>
+
+        <form action="#" method="post">
+          <div>
+            <label for="user-name">Твоє ім’я</label>
+            <input
+              type="text"
+              id="user-name"
+              name="name"
+              placeholder="<Без імені>"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="user-email">Електронна пошта</label>
+            <input
+              type="email"
+              id="user-email"
+              name="email"
+              placeholder="name@example.com"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="user-platform">Основна платформа</label>
+            <select id="user-platform" name="platform">
+              <option value="pc">ПК (PC)</option>
+              <option value="playstation">PlayStation</option>
+              <option value="xbox">Xbox</option>
+              <option value="nintendo">Nintendo Switch</option>
+            </select>
+          </div>
+
+          <button type="submit">Записатися на тестування</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>2026 GameShelf. Усі права захищено.</p>
+      <p>
+        Зв’язатися з нами:
+        <a href="mailto:donottext@gameshelf.example"
+          >donottext@gameshelf.example</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>
